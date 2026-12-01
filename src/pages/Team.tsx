@@ -16,7 +16,7 @@ export function Team() {
         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: "var(--space-3)" }}>
           {members.map((m) => (
             <li key={m.name} style={{ display: "flex", alignItems: "center", gap: "var(--space-3)" }}>
-              <span style={{ width: 28, height: 28, borderRadius: "50%", background: "#dad8ce" }} />
+              <span style={{ width: 28, height: 28, borderRadius: "50%", background: "var(--color-border)" }} />
               <span style={{ fontSize: "var(--font-size-md)" }}>{m.name}</span>
               <span style={{ color: "#8a887f", fontSize: "var(--font-size-sm)" }}>{m.role}</span>
               {m.pending ? (
