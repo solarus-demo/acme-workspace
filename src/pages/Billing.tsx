@@ -16,10 +16,7 @@ export function Billing() {
             <p style={{ color: "#6e6c63", margin: "var(--space-1) 0 0", fontSize: 14 }}>Renews on December 1. Up to 10 projects.</p>
           </div>
           <Badge tone="success">Active</Badge>
-          {/* The sales team wanted this one to stand out. */}
-          <button style={{ marginLeft: "auto", background: "#f26a2e", color: "#fff", border: "none", borderRadius: 6, padding: "9px 14px", fontSize: 14 }}>
-            Upgrade plan
-          </button>
+          <Button style={{ marginLeft: "auto" }}>Upgrade plan</Button>
         </div>
       </Card>
       <Card title="Invoices">
