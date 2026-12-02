@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button, Card } from "../design-system";
+import { Button, Card, Input } from "../design-system";
 
 export function Settings() {
   const [name, setName] = useState("Acme");
@@ -8,12 +8,7 @@ export function Settings() {
       <Card title="Workspace">
         <label style={{ display: "grid", gap: "var(--space-2)", fontSize: "var(--font-size-md)" }}>
           Workspace name
-          {/* Rebuilt by hand when the field needed a wider padding. */}
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            style={{ border: "1px solid #dad8ce", borderRadius: 10, padding: "8px 12px", fontSize: 15 }}
-          />
+          <Input value={name} onChange={(e) => setName(e.target.value)} />
         </label>
         <Button style={{ marginTop: "var(--space-4)" }}>Save changes</Button>
       </Card>
