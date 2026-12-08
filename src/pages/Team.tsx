@@ -1,4 +1,4 @@
-import { Card } from "../design-system";
+import { Badge, Card } from "../design-system";
 import { InviteDialog } from "../features/team/InviteDialog";
 
 const members = [
@@ -20,8 +20,8 @@ export function Team() {
               <span style={{ fontSize: "var(--font-size-md)" }}>{m.name}</span>
               <span style={{ color: "#8a887f", fontSize: "var(--font-size-sm)" }}>{m.role}</span>
               {m.pending ? (
-                <span style={{ marginLeft: "auto", background: "#fff4e8", color: "#b8470f", borderRadius: 3, padding: "2px 6px", fontSize: 12 }}>
-                  Pending
+                <span style={{ marginLeft: "auto" }}>
+                  <Badge tone="neutral">Pending</Badge>
                 </span>
               ) : null}
             </li>
